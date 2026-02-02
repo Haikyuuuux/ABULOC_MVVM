@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MVVM List Demo</string>
+    <string name="title_users">People &amp; Products</string>
+    <string name="filter_users">Users</string>
+    <string name="filter_products">Products</string>
+    <string name="filter_all">All</string>
+</resources>
+
+
